@@ -334,7 +334,7 @@
 {"type":"Feature","properties":{"stop_id":"A0238","stop_name":"René-Lévesque / de la Montagne (––)","icons":["orange.png","exo11.png","exo12.png","exo14.png"]},"geometry":{"type":"Point","coordinates":[-73.572315,45.496432]}},
 {"type":"Feature","properties":{"stop_id":"A0239","stop_name":"Marcel-Laurin / No 2100 (––)"},"geometry":{"type":"Point","coordinates":[-73.703221,45.519433]}},
 {"type":"Feature","properties":{"stop_id":"A0240","stop_name":"Saint-Hubert / de la Commune (––)"},"geometry":{"type":"Point","coordinates":[-73.550060,45.512189]}},
-{"type":"Feature","properties":{"stop_id":"A0241","stop_name":"TBD (––)"},"geometry":{"type":"Point","coordinates":[-73.677397,45.507631]}},
+{"type":"Feature","properties":{"stop_id":"A0241","stop_name":"Peel / du Square-Dorchester (––)"},"geometry":{"type":"Point","coordinates":[-73.571716,45.499552]}},
 {"type":"Feature","properties":{"stop_id":"A0242","stop_name":"Saint-Hubert / de la Commune (––)"},"geometry":{"type":"Point","coordinates":[-73.549713,45.511989]}},
 {"type":"Feature","properties":{"stop_id":"A0243","stop_name":"Notre-Dame / Saint-Henri (––)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.584533,45.477594]}},
 {"type":"Feature","properties":{"stop_id":"A0244","stop_name":"Bernard / De L'Épée (––)"},"geometry":{"type":"Point","coordinates":[-73.607778,45.521292]}},

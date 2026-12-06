@@ -8253,7 +8253,7 @@
 {"type":"Feature","properties":{"stop_id":"62071","stop_name":"Saint-Jacques / du Chalet (62071)"},"geometry":{"type":"Point","coordinates":[-73.646557,45.444535]}},
 {"type":"Feature","properties":{"stop_id":"62074","stop_name":"André-Prévost / Claude-Vivier (62074)"},"geometry":{"type":"Point","coordinates":[-73.558688,45.447725]}},
 {"type":"Feature","properties":{"stop_id":"62076","stop_name":"Robert-Bourassa / Ottawa (62076)","icons":["rem.png"]},"geometry":{"type":"Point","coordinates":[-73.557091,45.496864]}},
-{"type":"Feature","properties":{"stop_id":"62077","stop_name":"René-Lévesque / Monseigneur-Charbonneau (62077)"},"geometry":{"type":"Point","coordinates":[-73.568373,45.501120]}},
+{"type":"Feature","properties":{"stop_id":"62077","stop_name":"René-Lévesque / Monseigneur-Charbonneau (62077)"},"geometry":{"type":"Point","coordinates":[-73.568171,45.501243]}},
 {"type":"Feature","properties":{"stop_id":"62078","stop_name":"Berlioz / O'Reilly (62078)"},"geometry":{"type":"Point","coordinates":[-73.542303,45.462716]}},
 {"type":"Feature","properties":{"stop_id":"62080","stop_name":"Station Île-des-Soeurs (62080)","icons":["rem.png"]},"geometry":{"type":"Point","coordinates":[-73.537617,45.471009]}},
 {"type":"Feature","properties":{"stop_id":"62081","stop_name":"Hymus / des Sources (62081)"},"geometry":{"type":"Point","coordinates":[-73.788095,45.477106]}},

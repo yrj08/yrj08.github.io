@@ -1682,7 +1682,7 @@
 {"type":"Feature","properties":{"stop_id":"51810","stop_name":"Armand-Bombardier / Maurice-Duplessis (51810)"},"geometry":{"type":"Point","coordinates":[-73.589748,45.631509]}},
 {"type":"Feature","properties":{"stop_id":"51811","stop_name":"Maurice-Duplessis / Armand-Bombardier (51811)"},"geometry":{"type":"Point","coordinates":[-73.589598,45.631239]}},
 {"type":"Feature","properties":{"stop_id":"51812","stop_name":"Bélanger / 16e Avenue (51812)"},"geometry":{"type":"Point","coordinates":[-73.591002,45.560860]}},
-{"type":"Feature","properties":{"stop_id":"51813","stop_name":"Notre-Dame / Côte-Saint-Paul (51813)"},"geometry":{"type":"Point","coordinates":[-73.593144,45.469450]}},
+{"type":"Feature","properties":{"stop_id":"51813","stop_name":"Notre-Dame / Côte-Saint-Paul (51813)"},"geometry":{"type":"Point","coordinates":[-73.593057,45.469489]}},
 {"type":"Feature","properties":{"stop_id":"51817","stop_name":"Jean-Talon / 24e Avenue (51817)"},"geometry":{"type":"Point","coordinates":[-73.590106,45.568055]}},
 {"type":"Feature","properties":{"stop_id":"51818","stop_name":"Jean-Talon / 24e Avenue (51818)"},"geometry":{"type":"Point","coordinates":[-73.590098,45.567829]}},
 {"type":"Feature","properties":{"stop_id":"51819","stop_name":"Papineau / Rosemont (51819)"},"geometry":{"type":"Point","coordinates":[-73.591084,45.540651]}},

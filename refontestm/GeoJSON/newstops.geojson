@@ -71,6 +71,7 @@
 {"type":"Feature","properties":{"stop_id":"61057","stop_name":"Cavendish / Louis-Pasteur (61057)"},"geometry":{"type":"Point","coordinates":[-73.668894,45.478979]}},
 {"type":"Feature","properties":{"stop_id":"61086","stop_name":"Gouin / Grenet (61086)","icons":["bus.png"]},"geometry":{"type":"Point","coordinates":[-73.719591,45.532332]}},
 {"type":"Feature","properties":{"stop_id":"61126","stop_name":"De Salaberry / de Madrid (61126)"},"geometry":{"type":"Point","coordinates":[-73.803604,45.485447]}},
+{"type":"Feature","properties":{"stop_id":"61193","stop_name":"de la Commune / Saint-Laurent (61193)"},"geometry":{"type":"Point","coordinates":[-73.553181,45.505150]}},
 {"type":"Feature","properties":{"stop_id":"61234","stop_name":"Sainte-Marie / de l'Anse-à-l'Orme (61234)"},"geometry":{"type":"Point","coordinates":[-73.898515,45.436265]}},
 {"type":"Feature","properties":{"stop_id":"61390","stop_name":"Station Henri-Bourassa (61390)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.667649,45.555849]}},
 {"type":"Feature","properties":{"stop_id":"61510","stop_name":"Yves-Prévost / Joseph-Renaud (61510)"},"geometry":{"type":"Point","coordinates":[-73.54625,45.604323]}},

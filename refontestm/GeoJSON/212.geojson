@@ -10,7 +10,7 @@
                 "variant": "main",
                 "stops": ["58582","58558","58556","58593","62741","62771","62743","62744",
                           "62533","58587","58581","58575","58573","62521","62574"],
-                "headsign": "Est - Station Anse-à-l'Orme"
+                "headsign": "Nord - Station Anse-à-l'Orme"
             },
             "geometry": {
                 "type": "LineString",
@@ -313,7 +313,7 @@
                 "variant": "main",
                 "stops": ["62574","58413","58595","58574","58552","58588","58553","62738",
                           "62739","62740","58563","58582"],
-                "headsign": "Ouest - Gare Sainte-Anne-de-Bellevue"
+                "headsign": "Sud - Gare Sainte-Anne-de-Bellevue"
             },
             "geometry": {
                 "type": "LineString",

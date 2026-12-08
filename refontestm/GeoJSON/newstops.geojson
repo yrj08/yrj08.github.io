@@ -425,6 +425,8 @@
 {"type":"Feature","properties":{"stop_id":"A9953","stop_name":"SRB Pie-IX / Sainte-Catherine (––)","icons":["srb.png"]},"geometry":{"type":"Point","coordinates":[-73.536016,45.548652]}},
 {"type":"Feature","properties":{"stop_id":"A9954","stop_name":"SRB Pie-IX / Ontario (––)","icons":["srb.png"]},"geometry":{"type":"Point","coordinates":[-73.541623,45.550448]}},
 {"type":"Feature","properties":{"stop_id":"A9955","stop_name":"SRB Pie-IX / de Rouen (––)","icons":["srb.png"]},"geometry":{"type":"Point","coordinates":[-73.545234,45.551616]}},
+{"type":"Feature","properties":{"stop_id":"A9990","stop_name":"Carrie-Derick / No 1333 (localisation provisoire) (––)"},"geometry":{"type":"Point","coordinates":[-73.538560,45.482318]}},
+{"type":"Feature","properties":{"stop_id":"A9991","stop_name":"Carrie-Derick / Fernand-Seguin (localisation provisoire) (––)"},"geometry":{"type":"Point","coordinates":[-73.539524,45.479532]}},
 {"type":"Feature","properties":{"stop_id":"A9992","stop_name":"Station Anjou (localisation provisoire) (––)","icons":["bleue.png"]},"geometry":{"type":"Point","coordinates":[-73.559231,45.601045]}},
 {"type":"Feature","properties":{"stop_id":"A9993","stop_name":"Station Anjou (localisation provisoire) (––)","icons":["bleue.png"]},"geometry":{"type":"Point","coordinates":[-73.559409,45.601121]}},
 {"type":"Feature","properties":{"stop_id":"A9994","stop_name":"Station Anjou (localisation provisoire) (––)","icons":["bleue.png"]},"geometry":{"type":"Point","coordinates":[-73.559481,45.600873]}},

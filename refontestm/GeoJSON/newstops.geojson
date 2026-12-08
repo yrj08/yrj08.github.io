@@ -4,6 +4,7 @@
 {"type":"Feature","properties":{"stop_id":"50536","stop_name":"de Louvain / Saint-Hubert (50536)"},"geometry":{"type":"Point","coordinates":[-73.649386,45.553768]}},
 {"type":"Feature","properties":{"stop_id":"51242","stop_name":"Décarie / Brillon (51242)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.618819,45.478879]}},
 {"type":"Feature","properties":{"stop_id":"51702","stop_name":"Saint-Jacques / Saint-Rémi (51702)"},"geometry":{"type":"Point","coordinates":[-73.596641,45.474033]}},
+{"type":"Feature","properties":{"stop_id":"51834","stop_name":"Saint-Rémi / Côte-Saint-Paul (51834)"},"geometry":{"type":"Point","coordinates":[-73.59231,45.471184]}},
 {"type":"Feature","properties":{"stop_id":"51905","stop_name":"Papineau / escalier des Carrières (51905)"},"geometry":{"type":"Point","coordinates":[-73.587893,45.538996]}},
 {"type":"Feature","properties":{"stop_id":"52004","stop_name":"Notre-Dame / Beaudoin (52004)"},"geometry":{"type":"Point","coordinates":[-73.586574,45.475113]}},
 {"type":"Feature","properties":{"stop_id":"53047","stop_name":"Station Papineau (Cartier / Sainte-Catherine) (53047)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.552124,45.523512]}},

@@ -983,7 +983,7 @@
 {"type":"Feature","properties":{"stop_id":"51022","stop_name":"Van Horne / Hudson (51022)"},"geometry":{"type":"Point","coordinates":[-73.628275,45.505346]}},
 {"type":"Feature","properties":{"stop_id":"51023","stop_name":"Goyer / Wilderton (51023)"},"geometry":{"type":"Point","coordinates":[-73.628112,45.512399]}},
 {"type":"Feature","properties":{"stop_id":"51024","stop_name":"Clanranald / Snowdon (51024)"},"geometry":{"type":"Point","coordinates":[-73.628969,45.480042]}},
-{"type":"Feature","properties":{"stop_id":"51025","stop_name":"Somerled / Côte-Saint-Luc (51025)"},"geometry":{"type":"Point","coordinates":[-73.628791,45.478258]}},
+{"type":"Feature","properties":{"stop_id":"51025","stop_name":"Somerled / Côte-Saint-Luc (51025)"},"geometry":{"type":"Point","coordinates":[-73.628889,45.478172]}},
 {"type":"Feature","properties":{"stop_id":"51026","stop_name":"Cavendish / Sherbrooke (51026)"},"geometry":{"type":"Point","coordinates":[-73.628532,45.463630]}},
 {"type":"Feature","properties":{"stop_id":"51027","stop_name":"Sherbrooke / Cavendish (51027)"},"geometry":{"type":"Point","coordinates":[-73.628851,45.463866]}},
 {"type":"Feature","properties":{"stop_id":"51028","stop_name":"Cavendish / Sherbrooke (51028)"},"geometry":{"type":"Point","coordinates":[-73.629274,45.463768]}},

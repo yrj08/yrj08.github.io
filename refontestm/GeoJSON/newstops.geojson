@@ -164,7 +164,7 @@
 {"type":"Feature","properties":{"stop_id":"A0066","stop_name":"Saint-Patrick / No 5870 (––)"},"geometry":{"type":"Point","coordinates":[-73.602866,45.460948]}},
 {"type":"Feature","properties":{"stop_id":"A0067","stop_name":"Saint-Patrick / Irwin (––)"},"geometry":{"type":"Point","coordinates":[-73.613026,45.457584]}},
 {"type":"Feature","properties":{"stop_id":"A0068","stop_name":"Saint-Patrick / No 6000 (––)"},"geometry":{"type":"Point","coordinates":[-73.609132,45.458866]}},
-{"type":"Feature","properties":{"stop_id":"A0069","stop_name":"Plamondon / Clanranald (––)"},"geometry":{"type":"Point","coordinates":[-73.647636,45.488260]}},
+{"type":"Feature","properties":{"stop_id":"A0069","stop_name":"Côte-Saint-Luc / de Terrebonne (––)"},"geometry":{"type":"Point","coordinates":[-73.624157,45.479322]}},
 {"type":"Feature","properties":{"stop_id":"A0070","stop_name":"Beaubien / Cartier (––)"},"geometry":{"type":"Point","coordinates":[-73.596394,45.543547]}},
 {"type":"Feature","properties":{"stop_id":"A0071","stop_name":"Notre-Dame / Pie-IX (––)"},"geometry":{"type":"Point","coordinates":[-73.533423,45.547497]}},
 {"type":"Feature","properties":{"stop_id":"A0072","stop_name":"Saint-Patrick / Shearer (––)"},"geometry":{"type":"Point","coordinates":[-73.564166,45.484825]}},

@@ -77,7 +77,7 @@
 {"type":"Feature","properties":{"stop_id":"61390","stop_name":"Station Henri-Bourassa (61390)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.667649,45.555849]}},
 {"type":"Feature","properties":{"stop_id":"61510","stop_name":"Yves-Prévost / Joseph-Renaud (61510)"},"geometry":{"type":"Point","coordinates":[-73.54625,45.604323]}},
 {"type":"Feature","properties":{"stop_id":"61558","stop_name":"Décarie / No 1000 (CUSM) (61558)"},"geometry":{"type":"Point","coordinates":[-73.603233,45.471740]}},
-{"type":"Feature","properties":{"stop_id":"61565","stop_name":"Station De L'Église (Galt / Wellington) (61565)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.567319,45.461872]}},
+{"type":"Feature","properties":{"stop_id":"61565","stop_name":"Station De L'Église (Galt / Wellington) (61565)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.567514,45.461876]}},
 {"type":"Feature","properties":{"stop_id":"61625","stop_name":"Boucle Thimens (61625)"},"geometry":{"type":"Point","coordinates":[-73.707814,45.501661]}},
 {"type":"Feature","properties":{"stop_id":"61660","stop_name":"Station Angrignon (61660)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.602744,45.446423]}},
 {"type":"Feature","properties":{"stop_id":"61669","stop_name":"de l'Île-des-Soeurs / René-Lévesque (61669)"},"geometry":{"type":"Point","coordinates":[-73.544996,45.466046]}},

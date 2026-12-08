@@ -5818,7 +5818,7 @@
 {"type":"Feature","properties":{"stop_id":"56625","stop_name":"LaSalle / Victor (56625)"},"geometry":{"type":"Point","coordinates":[-73.566906,45.468197]}},
 {"type":"Feature","properties":{"stop_id":"56626","stop_name":"Wellington / 1re Avenue (56626)"},"geometry":{"type":"Point","coordinates":[-73.567469,45.458533]}},
 {"type":"Feature","properties":{"stop_id":"56627","stop_name":"Wellington / 1re Avenue (56627)"},"geometry":{"type":"Point","coordinates":[-73.567345,45.458319]}},
-{"type":"Feature","properties":{"stop_id":"56630","stop_name":"Station De L'Église (Galt / Wellington) (56630)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.567511,45.461881]}},
+{"type":"Feature","properties":{"stop_id":"56630","stop_name":"Station De L'Église (Galt / Wellington) (56630)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.567297,45.461866]}},
 {"type":"Feature","properties":{"stop_id":"56631","stop_name":"Station De L'Église (Wellington / Galt) (56631)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.567032,45.461777]}},
 {"type":"Feature","properties":{"stop_id":"56632","stop_name":"Station De L'Église (Wellington / Galt) (56632)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.567193,45.461538]}},
 {"type":"Feature","properties":{"stop_id":"56634","stop_name":"Station De L'Église (56634)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.566794,45.462823]}},

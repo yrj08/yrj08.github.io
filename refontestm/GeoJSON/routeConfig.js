@@ -495,7 +495,7 @@ window.routeConfigs = {
   "29": {title: "Ligne 29 • Rachel", type: "regulier",
     files: {currentShapes: "../GeoJSON/curr-029.geojson", newShapes: "../GeoJSON/029.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Est – Station Pie-IX", 
+    directionLabels: {outbound: "Est – Station Préfontaine", 
                       inbound: "Ouest – Station Place-d'Armes"},
     branchStyles: {
       "298888": {line: {color: "#009EE0", weight: 4, opacity: 1},
@@ -588,7 +588,7 @@ window.routeConfigs = {
     files: {currentShapes: "../GeoJSON/curr-034.geojson", newShapes: "../GeoJSON/034.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
     directionLabels: {outbound: "Est – Station Viau", 
-                      inbound: "Ouest – Station Papineau"},
+                      inbound: "Ouest – Station Frontenac"},
     branchStyles: {
       "340002": {line: {color: "#009EE0", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#009EE0", fillOpacity: 1, shape: "circle"}},
@@ -971,7 +971,7 @@ window.routeConfigs = {
     files: {currentShapes: "../GeoJSON/curr-056.geojson", newShapes: "../GeoJSON/056.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
     directionLabels: {outbound: "Nord – Station Henri-Bourassa", 
-                      inbound: "Sud – Station Jean-Talon"},
+                      inbound: "Sud – Station Rosemont"},
     branchStyles: {
       "568888": {line: {color: "#009EE0", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#009EE0", fillOpacity: 1, shape: "circle"}},
@@ -1027,24 +1027,18 @@ window.routeConfigs = {
       <li>Améliorer la vitesse commerciale.</li>
     `},
 
-  "63": {title: "Ligne 63 • Girouard", type: "regulier",
+  "63": {title: "Ligne 63 • Girouard", type: "aboli",
     files: {currentShapes: "../GeoJSON/curr-063.geojson", newShapes: "../GeoJSON/063.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Nord – Vézina / Macdonald", 
-                      inbound: "Sud – Station Atwater"},
+    directionLabels: {outbound: "Nord", inbound: "Sud"},
     branchStyles: {
-      "638888": {line: {color: "#009EE0", weight: 4, opacity: 1},
-          stop: {radius: 4, weight: 3, color: "#009EE0", fillOpacity: 1, shape: "circle"}},
-      "639999": {line: {color: "#5DBDEA", weight: 4, opacity: 1},
-          stop: {radius: 4, weight: 3, color: "#5DBDEA", fillOpacity: 1, shape: "circle"}},
       "current": {line: {color: "#FFB350", weight: 10, opacity: 1},
           stop: {radius: 5, weight: 5, color: "#FFB350", fillOpacity: 1, shape: "circle"}}},
     changements: `
-      <li></li>
-      <li>Retrait de quelques arrêts trop rapprochés.</li>
+      <li>Retrait du service: ligne fusionnée avec la ligne 102.</li>
     `,
     pourquoi: `
-      <li>Améliorer la vitesse commerciale.</li>
+      <li>Permettre un accès direct au centre-ville.</li>
     `},
   
   "64": {title: "Ligne 64 • Grenet", type: "frequent_pointe",
@@ -1071,11 +1065,11 @@ window.routeConfigs = {
     files: {currentShapes: "../GeoJSON/curr-066.geojson", newShapes: "../GeoJSON/066.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
     directionLabels: {outbound: "Est – Station Guy-Concordia", 
-                      inbound: "Ouest – Connaught / Westmore"},
+                      inbound: "Ouest – Carré Décarie"},
     branchStyles: {
-      "669999": {line: {color: "#009EE0", weight: 4, opacity: 1},
+      "668888": {line: {color: "#009EE0", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#009EE0", fillOpacity: 1, shape: "circle"}},
-      "668888": {line: {color: "#5DBDEA", weight: 4, opacity: 1},
+      "669999": {line: {color: "#5DBDEA", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#5DBDEA", fillOpacity: 1, shape: "circle"}},
       "current": {line: {color: "#FFB350", weight: 10, opacity: 1},
           stop: {radius: 5, weight: 5, color: "#FFB350", fillOpacity: 1, shape: "circle"}}},
@@ -1470,7 +1464,7 @@ window.routeConfigs = {
   "97": {title: "Ligne 97 • Mont-Royal", type: "regulier",
     files: {currentShapes: "../GeoJSON/curr-097.geojson", newShapes: "../GeoJSON/097.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Est – Station Préfontaine", 
+    directionLabels: {outbound: "Est – Station Pie-IX", 
                       inbound: "Ouest – Parc du Mont-Royal"},
     branchStyles: {
       "978888": {line: {color: "#009EE0", weight: 4, opacity: 1},
@@ -1547,18 +1541,24 @@ window.routeConfigs = {
       <li>Améliorer la vitesse commerciale.</li>
     `},
 
-  "102": {title: "Ligne 102 • Somerled", type: "aboli",
+  "102": {title: "Ligne 102 • Somerled", type: "regulier",
     files: {currentShapes: "../GeoJSON/curr-102.geojson", newShapes: "../GeoJSON/102.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Est", inbound: "Ouest"},
+    directionLabels: {outbound: "Est – Station Atwater", 
+                      inbound: "Ouest – Connaught / Westmore"},
     branchStyles: {
+      "1028888": {line: {color: "#009EE0", weight: 4, opacity: 1},
+          stop: {radius: 4, weight: 3, color: "#009EE0", fillOpacity: 1, shape: "circle"}},
+      "1029999": {line: {color: "#5DBDEA", weight: 4, opacity: 1},
+          stop: {radius: 4, weight: 3, color: "#5DBDEA", fillOpacity: 1, shape: "circle"}},
       "current": {line: {color: "#FFB350", weight: 10, opacity: 1},
           stop: {radius: 5, weight: 5, color: "#FFB350", fillOpacity: 1, shape: "circle"}}},
     changements: `
-      <li>Retrait du service: ligne fusionnée avec la ligne 66.</li>
+      <li></li>
+      <li>Retrait de quelques arrêts trop rapprochés.</li>
     `,
     pourquoi: `
-      <li>Permettre un accès direct au centre-ville.</li>
+      <li>Améliorer la vitesse commerciale.</li>
     `},
   
   "103": {title: "Ligne 103 • Monkland", type: "frequent_pointe",
@@ -2129,7 +2129,7 @@ window.routeConfigs = {
   "150": {title: "Ligne 150 • René-Lévesque", type: "regulier",
     files: {currentShapes: "../GeoJSON/curr-150.geojson", newShapes: "../GeoJSON/150.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Est – Station Papineau", 
+    directionLabels: {outbound: "Est – Station Frontenac", 
                       inbound: "Ouest – Station Atwater"},
     branchStyles: {
       "1508888": {line: {color: "#009EE0", weight: 4, opacity: 1},
@@ -2170,7 +2170,7 @@ window.routeConfigs = {
     files: {currentShapes: "../GeoJSON/curr-160.geojson", newShapes: "../GeoJSON/160.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
     directionLabels: {outbound: "Est – Station Beaubien", 
-                      inbound: "Ouest – Clanranald / David-Lewis"},
+                      inbound: "Ouest – Carré Décarie"},
     branchStyles: {
       "1600014": {line: {color: "#781B7D", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#781B7D", fillOpacity: 1, shape: "circle"}},
@@ -2289,7 +2289,7 @@ window.routeConfigs = {
   "168": {title: "Ligne 168 • Cité-du-Havre", type: "regulier",
     files: {currentShapes: "../GeoJSON/curr-168.geojson", newShapes: "../GeoJSON/168.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Nord – Gare Lucien-L'Allier", 
+    directionLabels: {outbound: "Nord – Station McGill", 
                       inbound: "Sud – André-Prévost / Serge-Garant"},
     branchStyles: {
       "1688888": {line: {color: "#009EE0", weight: 4, opacity: 1},
@@ -3044,8 +3044,8 @@ window.routeConfigs = {
   "212": {title: "Ligne 212 • Sainte-Anne", type: "regulier",
     files: {currentShapes: "../GeoJSON/curr-212.geojson", newShapes: "../GeoJSON/212.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Boucle - Gare Sainte-Anne-de-Bellevue", 
-                      inbound: "Boucle - Station Anse-à-l'Orme"},
+    directionLabels: {outbound: "Nord - Station Anse-à-l'Orme", 
+                      inbound: "Sud - Gare Sainte-Anne-de-Bellevue"},
     branchStyles: {
       "2129999": {line: {color: "#009EE0", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#009EE0", fillOpacity: 1, shape: "circle"}},
@@ -4343,7 +4343,7 @@ window.routeConfigs = {
   "420": {title: "Ligne 420 • Express Notre-Dame-de-Grâce", type: "pointe",
     files: {currentShapes: "../GeoJSON/curr-420.geojson", newShapes: "../GeoJSON/420.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
-    directionLabels: {outbound: "Est – Station Place-des-Arts", 
+    directionLabels: {outbound: "Est – Station Saint-Laurent", 
                       inbound: "Ouest – Côte-Saint-Luc / Westminster"},
     branchStyles: {
       "4208888": {line: {color: "#009EE0", weight: 4, opacity: 1},

@@ -7997,7 +7997,7 @@
 {"type":"Feature","properties":{"stop_id":"61562","stop_name":"Gaétan-Laberge / Gilberte-Dubé (61562)"},"geometry":{"type":"Point","coordinates":[-73.562332,45.470171]}},
 {"type":"Feature","properties":{"stop_id":"61563","stop_name":"Gaétan-Laberge / Rhéaume (61563)"},"geometry":{"type":"Point","coordinates":[-73.562953,45.467863]}},
 {"type":"Feature","properties":{"stop_id":"61564","stop_name":"Station De L'Église (61564)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.566297,45.462797]}},
-{"type":"Feature","properties":{"stop_id":"61566","stop_name":"Gaétan-Laberge / de l'Église (61566)"},"geometry":{"type":"Point","coordinates":[-73.562548,45.463420]}},
+{"type":"Feature","properties":{"stop_id":"61566","stop_name":"Gaétan-Laberge / de l'Église (61566)"},"geometry":{"type":"Point","coordinates":[-73.562498,45.463214]}},
 {"type":"Feature","properties":{"stop_id":"61567","stop_name":"Hôpital de Verdun (Gaétan-Laberge / Hickson) (61567)"},"geometry":{"type":"Point","coordinates":[-73.562715,45.465060]}},
 {"type":"Feature","properties":{"stop_id":"61568","stop_name":"Stade Ronald-Piché (Gaétan-Laberge / No 3750) (61568)"},"geometry":{"type":"Point","coordinates":[-73.562308,45.466602]}},
 {"type":"Feature","properties":{"stop_id":"61569","stop_name":"Gaétan-Laberge / Rhéaume (61569)"},"geometry":{"type":"Point","coordinates":[-73.562688,45.467701]}},

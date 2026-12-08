@@ -2456,7 +2456,7 @@
 {"type":"Feature","properties":{"stop_id":"52729","stop_name":"Ontario / Atateken (52729)"},"geometry":{"type":"Point","coordinates":[-73.562919,45.520320]}},
 {"type":"Feature","properties":{"stop_id":"52730","stop_name":"Atateken / Ontario (52730)"},"geometry":{"type":"Point","coordinates":[-73.563184,45.520210]}},
 {"type":"Feature","properties":{"stop_id":"52731","stop_name":"Ontario / Atateken (52731)"},"geometry":{"type":"Point","coordinates":[-73.562947,45.520005]}},
-{"type":"Feature","properties":{"stop_id":"52732","stop_name":"Robert-Bourassa / Viger (52732)"},"geometry":{"type":"Point","coordinates":[-73.564146,45.499932]}},
+{"type":"Feature","properties":{"stop_id":"52732","stop_name":"Robert-Bourassa / Viger (52732)","icons":["orange.png","rem.png","exo13.png"]},"geometry":{"type":"Point","coordinates":[-73.564146,45.499932]}},
 {"type":"Feature","properties":{"stop_id":"52734","stop_name":"du Mont-Royal / De Chambly (52734)"},"geometry":{"type":"Point","coordinates":[-73.562113,45.551749]}},
 {"type":"Feature","properties":{"stop_id":"52735","stop_name":"Sherbrooke / Parthenais (52735)"},"geometry":{"type":"Point","coordinates":[-73.562558,45.532643]}},
 {"type":"Feature","properties":{"stop_id":"52737","stop_name":"Sherbrooke / Parthenais (52737)"},"geometry":{"type":"Point","coordinates":[-73.562432,45.532278]}},

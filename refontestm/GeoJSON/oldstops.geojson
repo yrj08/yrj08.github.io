@@ -1966,7 +1966,7 @@
 {"type":"Feature","properties":{"stop_id":"52145","stop_name":"Saint-Joseph / Papineau (52145)"},"geometry":{"type":"Point","coordinates":[-73.579524,45.535028]}},
 {"type":"Feature","properties":{"stop_id":"52147","stop_name":"Station Guy-Concordia (St-Mathieu/De Maisonneuve) (52147)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.580727,45.494608]}},
 {"type":"Feature","properties":{"stop_id":"52148","stop_name":"Station Guy-Concordia (De Maisonneuve/St-Mathieu) (52148)","icons":["verte.png"]},"geometry":{"type":"Point","coordinates":[-73.580889,45.494350]}},
-{"type":"Feature","properties":{"stop_id":"52149","stop_name":"René-Lévesque / Hope (52149)"},"geometry":{"type":"Point","coordinates":[-73.580721,45.489194]}},
+{"type":"Feature","properties":{"stop_id":"52149","stop_name":"René-Lévesque / Hope (52149)"},"geometry":{"type":"Point","coordinates":[-73.580171,45.489491]}},
 {"type":"Feature","properties":{"stop_id":"52151","stop_name":"Rachel / de l'Hôtel-de-Ville (52151)"},"geometry":{"type":"Point","coordinates":[-73.579956,45.519907]}},
 {"type":"Feature","properties":{"stop_id":"52152","stop_name":"Rachel / de l'Hôtel-de-Ville (52152)"},"geometry":{"type":"Point","coordinates":[-73.580014,45.519735]}},
 {"type":"Feature","properties":{"stop_id":"52153","stop_name":"des Pins / University (52153)"},"geometry":{"type":"Point","coordinates":[-73.580155,45.508352]}},

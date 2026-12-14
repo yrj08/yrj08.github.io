@@ -1065,7 +1065,7 @@ window.routeConfigs = {
     files: {currentShapes: "../GeoJSON/curr-066.geojson", newShapes: "../GeoJSON/066.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
     directionLabels: {outbound: "Est – Station Guy-Concordia", 
-                      inbound: "Ouest – Carré Décarie"},
+                      inbound: "Ouest – Vézina / Coolbrook"},
     branchStyles: {
       "668888": {line: {color: "#009EE0", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#009EE0", fillOpacity: 1, shape: "circle"}},
@@ -2170,7 +2170,7 @@ window.routeConfigs = {
     files: {currentShapes: "../GeoJSON/curr-160.geojson", newShapes: "../GeoJSON/160.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
     directionLabels: {outbound: "Est – Station Beaubien", 
-                      inbound: "Ouest – Carré Décarie"},
+                      inbound: "Ouest – Vézina / Coolbrook"},
     branchStyles: {
       "1600014": {line: {color: "#781B7D", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#781B7D", fillOpacity: 1, shape: "circle"}},

@@ -5,13 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-```
-<title>Trip ID Viewer</title>
+
+<title>Visualiseur de voyages</title>
 
 <style>
     body {
-        font-family: Arial, sans-serif;
-        margin: 30px;
+        margin: 25px;
         background: #f5f5f5;
         color: #222;
     }
@@ -38,17 +37,17 @@
     }
 
     input[type="text"] {
-        width: 300px;
-        padding: 10px;
-        font-size: 16px;
+        width: 240px;
+        padding: 7px;
+        font-size: 14px;
         border: 1px solid #aaa;
         border-radius: 4px;
         box-sizing: border-box;
     }
 
     button {
-        padding: 10px 18px;
-        font-size: 16px;
+        padding: 6px 10px;
+        font-size: 14px;
         border: 1px solid #888;
         border-radius: 4px;
         background: #e0e0e0;
@@ -79,15 +78,14 @@
     }
 
     table {
-        width: 100%;
         border-collapse: collapse;
-        min-width: 900px;
+        min-width: 600px;
     }
 
     th,
     td {
         border: 1px solid #ccc;
-        padding: 8px 10px;
+        padding: 0px 0px;
         text-align: left;
     }
 
@@ -142,24 +140,23 @@
         white-space: nowrap;
     }
 </style>
-```
+
 
 </head>
 
 <body>
 
-```
-<h1>Trip ID Viewer</h1>
-<h2>Data valid for September 2026 board period.</h2>
+
+<h1>Visualiseur de voyages</h1>
+<h3>Données valides pour la liste de septembre 2026.</h3>
 
 <div class="instructions">
-    Enter a trip ID to display the 30 preceding trips and
-    69 following trips.
+    Entrer un identifiant de voyage pour visualiser 100 voyages précédents et 200 voyages suivants.
 </div>
 
 <div class="file-container">
     <label for="fileInput">
-        <strong>Trip data file:</strong>
+        Importer un fichier (optionnel):
     </label>
 
     <input
@@ -174,12 +171,12 @@
     <input
         type="text"
         id="tripInput"
-        placeholder="Enter trip ID"
+        placeholder="Entrer l'identifiant du voyage"
         autocomplete="off"
     >
 
     <button id="searchButton">
-        Search
+        Rechercher
     </button>
 
 </div>
@@ -187,7 +184,7 @@
 <div id="status" class="status"></div>
 
 <div id="tableContainer" class="table-container"></div>
-```
+
 
 <script>
 
@@ -197,8 +194,8 @@
 
     const DATA_FILE = "trips.txt";
 
-    const PREVIOUS_TRIPS = 30;
-    const FOLLOWING_TRIPS = 69;
+    const PREVIOUS_TRIPS = 100;
+    const FOLLOWING_TRIPS = 200;
 
 
     // ============================================================
@@ -242,7 +239,7 @@
                 "Could not automatically load " +
                 DATA_FILE +
                 ". If you opened this HTML directly, " +
-                "select the TXT file below.",
+                "select the .txt file below.",
                 "error"
             );
         }

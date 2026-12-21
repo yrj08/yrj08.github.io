@@ -947,7 +947,7 @@ window.routeConfigs = {
     files: {currentShapes: "../GeoJSON/curr-055.geojson", newShapes: "../GeoJSON/055.geojson", 
             currentStops: "../GeoJSON/oldstops.geojson", newStops: "../GeoJSON/newstops.geojson"},
     directionLabels: {outbound: "Nord – Station Henri-Bourassa", 
-                      inbound: "Sud – Station Place-d'Armes"},
+                      inbound: "Sud – Saint-Laurent / Saint-Jacques"},
     branchStyles: {
       "558888": {line: {color: "#781B7D", weight: 4, opacity: 1},
           stop: {radius: 4, weight: 3, color: "#781B7D", fillOpacity: 1, shape: "circle"}},

@@ -7,7 +7,7 @@
                 "route": "804",
                 "direction": "outbound",
                 "branch": "8040020",
-                "variant": "main",
+                "variant": "temporary",
                 "stops": ["62043","54133","62144","51426","51290","51229","61664","51829","61719"],
                 "headsign": "Est - Station Laurier"
             },
@@ -176,7 +176,7 @@
                 "route": "804",
                 "direction": "inbound",
                 "branch": "8040021",
-                "variant": "main",
+                "variant": "temporary",
                 "stops": ["51965","51828","62826","51230","51391","51427","51544","53992","62043"],
                 "headsign": "Ouest - Parc du Mont-Royal"
             },

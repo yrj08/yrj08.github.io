@@ -333,7 +333,7 @@
 {"type":"Feature","properties":{"stop_id":"A0231","stop_name":"Rodolphe-Pagé / Stuart-Graham (––)"},"geometry":{"type":"Point","coordinates":[-73.753913,45.450163]}},
 {"type":"Feature","properties":{"stop_id":"A0232","stop_name":"Strathmore / Ethel (––)"},"geometry":{"type":"Point","coordinates":[-73.567723,45.468688]}},
 {"type":"Feature","properties":{"stop_id":"A0233","stop_name":"Sainte-Catherine / Bercy (––)"},"geometry":{"type":"Point","coordinates":[-73.544557,45.532005]}},
-{"type":"Feature","properties":{"stop_id":"A0234","stop_name":"TBD (––)"},"geometry":{"type":"Point","coordinates":[-73.689324,45.494176]}},
+{"type":"Feature","properties":{"stop_id":"A0234","stop_name":"Saint-Jean / Brunswick (––)"},"geometry":{"type":"Point","coordinates":[-73.829750,45.468400]}},
 {"type":"Feature","properties":{"stop_id":"A0235","stop_name":"Queen-Mary / Coolbrook (––)"},"geometry":{"type":"Point","coordinates":[-73.629931,45.482540]}},
 {"type":"Feature","properties":{"stop_id":"A0236","stop_name":"Décarie / De Maisonneuve (––)","icons":["orange.png","exo11.png","exo12.png","exo14.png"]},"geometry":{"type":"Point","coordinates":[-73.606187,45.473050]}},
 {"type":"Feature","properties":{"stop_id":"A0237","stop_name":"D'Iberville / Sherbrooke (––)"},"geometry":{"type":"Point","coordinates":[-73.560887,45.535671]}},

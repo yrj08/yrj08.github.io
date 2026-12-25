@@ -204,7 +204,7 @@
 {"type":"Feature","properties":{"stop_id":"A0102","stop_name":"des Grandes-Prairies / Pascal-Gagnon (––)"},"geometry":{"type":"Point","coordinates":[-73.601316,45.608291]}},
 {"type":"Feature","properties":{"stop_id":"A0103","stop_name":"Pascal-Gagnon / Henri-Bourassa (––)"},"geometry":{"type":"Point","coordinates":[-73.600729,45.612951]}},
 {"type":"Feature","properties":{"stop_id":"A0104","stop_name":"Rachel / Bourbonnière (––)"},"geometry":{"type":"Point","coordinates":[-73.556420,45.552117]}},
-{"type":"Feature","properties":{"stop_id":"A0105","stop_name":"TBD (––)"},"geometry":{"type":"Point","coordinates":[-73.552589,45.515344]}},
+{"type":"Feature","properties":{"stop_id":"A0105","stop_name":"Saint-Jean / de Pierrefonds (––)"},"geometry":{"type":"Point","coordinates":[-73.851563,45.491073]}},
 {"type":"Feature","properties":{"stop_id":"A0106","stop_name":"Rosemont / D'Iberville (––)"},"geometry":{"type":"Point","coordinates":[-73.586568,45.546286]}},
 {"type":"Feature","properties":{"stop_id":"A0107","stop_name":"Dickson / Sherbrooke (––)"},"geometry":{"type":"Point","coordinates":[-73.549657,45.573822]}},
 {"type":"Feature","properties":{"stop_id":"A0108","stop_name":"Langelier / Pierre-De Coubertin (––)"},"geometry":{"type":"Point","coordinates":[-73.534923,45.580536]}},

@@ -28,6 +28,7 @@
 {"type":"Feature","properties":{"stop_id":"55058","stop_name":"Fleury / Saint-Michel (55058)"},"geometry":{"type":"Point","coordinates":[-73.643019,45.579936]}},
 {"type":"Feature","properties":{"stop_id":"55307","stop_name":"Albert-Hudon / Henri-Bourassa (55307)"},"geometry":{"type":"Point","coordinates":[-73.605983,45.612221]}},
 {"type":"Feature","properties":{"stop_id":"55308","stop_name":"Albert-Hudon / Henri-Bourassa (55308)"},"geometry":{"type":"Point","coordinates":[-73.606998,45.613373]}},
+{"type":"Feature","properties":{"stop_id":"55465","stop_name":"Beaulac / Côte-Vertu (55465)"},"geometry":{"type":"Point","coordinates":[-73.707096,45.496094]}},
 {"type":"Feature","properties":{"stop_id":"55519","stop_name":"Côte-Vertu / Bertrand (55519)"},"geometry":{"type":"Point","coordinates":[-73.696144,45.503437]}},
 {"type":"Feature","properties":{"stop_id":"55807","stop_name":"Henri-Bourassa / No 5375 (55807)"},"geometry":{"type":"Point","coordinates":[-73.711953,45.519582]}},
 {"type":"Feature","properties":{"stop_id":"55839","stop_name":"Station Du Collège (Cartier / Ouimet) (55839)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.672753,45.508761]}},

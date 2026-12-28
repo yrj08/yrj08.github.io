@@ -134,7 +134,7 @@
 {"type":"Feature","properties":{"stop_id":"A0031","stop_name":"Masson / Molson (––)"},"geometry":{"type":"Point","coordinates":[-73.577304,45.544327]}},
 {"type":"Feature","properties":{"stop_id":"A0032","stop_name":"Dorchester / Marien (––)"},"geometry":{"type":"Point","coordinates":[-73.503170,45.633988]}},
 {"type":"Feature","properties":{"stop_id":"A0033","stop_name":"René-Lévesque / 18e Avenue (––)"},"geometry":{"type":"Point","coordinates":[-73.498736,45.645971]}},
-{"type":"Feature","properties":{"stop_id":"A0034","stop_name":"Broadway / Dorchester (––)"},"geometry":{"type":"Point","coordinates":[-73.503203,45.631369]}},
+{"type":"Feature","properties":{"stop_id":"A0034","stop_name":"Broadway / Dorchester (––)"},"geometry":{"type":"Point","coordinates":[-73.503591,45.631431]}},
 {"type":"Feature","properties":{"stop_id":"A0035","stop_name":"des Sources / Place Transcanadienne (––)","icons":["rem.png"]},"geometry":{"type":"Point","coordinates":[-73.791034,45.477911]}},
 {"type":"Feature","properties":{"stop_id":"A0036","stop_name":"Griffith / Cavendish (––)"},"geometry":{"type":"Point","coordinates":[-73.692285,45.489843]}},
 {"type":"Feature","properties":{"stop_id":"A0037","stop_name":"Marcel-Laurin / de l'Église (––)"},"geometry":{"type":"Point","coordinates":[-73.683988,45.507412]}},

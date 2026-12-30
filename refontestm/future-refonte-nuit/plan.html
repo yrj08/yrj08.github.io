@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 
   <style>
-    #map { height: 90vh; }
+    #map { height: 83vh; }
   </style>
 </head>
 
@@ -33,7 +33,630 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <h2>Tableau résumé du niveau de service</h2>
 
-
+<table border="1" class="dataframe">
+  <tbody>
+    <tr style="text-align: left;">
+      <th rowspan=3 colspan=2>Ligne</th>
+      <th colspan=8>Fréquence de passage</th>
+      <th rowspan=3>Note(s)</th>
+    </tr>
+    <tr style="text-align: left;">
+      <th colspan=4>Suggestion (refonte)</th>
+      <th colspan=4>Actuel (27J)</th>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Semaine</td>
+      <td>Vendredi</td>
+      <td>Samedi</td>
+      <td>Dimanche</td>
+      <td>Semaine</td>
+      <td>Vendredi</td>
+      <td>Samedi</td>
+      <td>Dimanche</td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=350">350 • Verdun / LaSalle</a></th>
+      <td>Est</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td>45</td>
+      <td></td>
+      <td></td>
+      <td>10-40</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=352">352 • Centrale</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td colspan=4>––</td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td colspan=4>––</td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=353">353 • Lacordaire / Maurice-Duplessis</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=354">354 • Sainte-Anne-de-Bellevue / Centre-Ville</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=355">355 • Pie-IX</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=356">356 • Sherbrooke / YUL Aéroport</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=357">357 • Saint-Michel</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=358">358 • René-Lévesque</a></th>
+      <td>Est</td>
+      <td colspan=4>––</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td colspan=4>––</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=359">359 • Papineau</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=360">360 • Avenue des Pins</a></th>
+      <td>Est</td>
+      <td colspan=4>––</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td colspan=4>––</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=361">361 • Saint-Denis</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=362">362 • Hochelaga / Notre-Dame</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=363">363 • Saint-Laurent</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=364">364 • Sherbrooke / Joseph-Renaud</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=365">365 • Du Parc</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=368">368 • Édouard-Montpetit</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=369">369 • Côte-des-Neiges</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=370">370 • Rosemont</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=371">371 • Décarie</a></th>
+      <td>Nord</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Sud</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=372">372 • Jean-Talon</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=376">376 • Pierrefonds / Centre-Ville</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=378">378 • Sauvé / YUL Aéroport</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=380">380 • Henri-Bourassa</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=382">382 • Pierrefonds / Saint-Charles</a></th>
+      <td>Est</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <th rowspan=2><a href="../routes/route.html?route=747">747 • YUL Aéroport / Centre-Ville</a></th>
+      <td>Est</td>
+      <td colspan=4>––</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr style="text-align: left;">
+      <td>Ouest</td>
+      <td colspan=4>––</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
   
 </body>
 </html>

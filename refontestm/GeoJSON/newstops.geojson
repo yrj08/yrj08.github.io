@@ -354,7 +354,7 @@
 {"type":"Feature","properties":{"stop_id":"A0251","stop_name":"Station Du Collège (du Collège / Décarie) (––)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.674639,45.509824]}},
 {"type":"Feature","properties":{"stop_id":"A0252","stop_name":"Station Parc (Ogilvy / Hutchison) (––)","icons":["bleue.png"]},"geometry":{"type":"Point","coordinates":[-73.624207,45.530675]}},
 {"type":"Feature","properties":{"stop_id":"A0253","stop_name":"Autoroute 20 / Fénelon (––)"},"geometry":{"type":"Point","coordinates":[-73.750719,45.448941]}},
-{"type":"Feature","properties":{"stop_id":"A0254","stop_name":"TBD (––)"},"geometry":{"type":"Point","coordinates":[-73.552085,45.507449]}},
+{"type":"Feature","properties":{"stop_id":"A0254","stop_name":"Claremount / Burton (––)"},"geometry":{"type":"Point","coordinates":[-73.602813,45.476066]}},
 {"type":"Feature","properties":{"stop_id":"A0255","stop_name":"Cavendish / Heywood (––)"},"geometry":{"type":"Point","coordinates":[-73.658364,45.475178]}},
 {"type":"Feature","properties":{"stop_id":"A0256","stop_name":"Kildare / No 6500 (––)"},"geometry":{"type":"Point","coordinates":[-73.658249,45.479289]}},
 {"type":"Feature","properties":{"stop_id":"A0257","stop_name":"Angrignon / Lionel-Boyer (––)"},"geometry":{"type":"Point","coordinates":[-73.606653,45.447201]}},

@@ -30,6 +30,7 @@
 {"type":"Feature","properties":{"stop_id":"55308","stop_name":"Albert-Hudon / Henri-Bourassa (55308)"},"geometry":{"type":"Point","coordinates":[-73.606998,45.613373]}},
 {"type":"Feature","properties":{"stop_id":"55465","stop_name":"Beaulac / Côte-Vertu (55465)"},"geometry":{"type":"Point","coordinates":[-73.707096,45.496094]}},
 {"type":"Feature","properties":{"stop_id":"55519","stop_name":"Côte-Vertu / Bertrand (55519)"},"geometry":{"type":"Point","coordinates":[-73.696144,45.503437]}},
+{"type":"Feature","properties":{"stop_id":"55641","stop_name":"Station Côte-Vertu (Côte-Vertu / Décarie) (55641)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.683242,45.514029]}},
 {"type":"Feature","properties":{"stop_id":"55807","stop_name":"Henri-Bourassa / No 5375 (55807)"},"geometry":{"type":"Point","coordinates":[-73.711953,45.519582]}},
 {"type":"Feature","properties":{"stop_id":"55839","stop_name":"Station Du Collège (Cartier / Ouimet) (55839)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.672753,45.508761]}},
 {"type":"Feature","properties":{"stop_id":"55904","stop_name":"Décarie / Edouard-Laurin (55904)"},"geometry":{"type":"Point","coordinates":[-73.681487,45.51333]}},

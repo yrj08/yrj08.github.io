@@ -941,7 +941,7 @@
 {"type":"Feature","properties":{"stop_id":"50990","stop_name":"Station Jarry (Jarry / Lajeunesse) (50990)","icons":["orange.png"]},"geometry":{"type":"Point","coordinates":[-73.628478,45.543613]}},
 {"type":"Feature","properties":{"stop_id":"50991","stop_name":"Sherbrooke / Walkley (50991)"},"geometry":{"type":"Point","coordinates":[-73.630892,45.462792]}},
 {"type":"Feature","properties":{"stop_id":"50992","stop_name":"Sherbrooke / Walkley (50992)"},"geometry":{"type":"Point","coordinates":[-73.630921,45.462600]}},
-{"type":"Feature","properties":{"stop_id":"50993","stop_name":"Pie-IX / 55e Rue (50993)","icons":["exo15.png"]},"geometry":{"type":"Point","coordinates":[-73.627141,45.582144]}},
+{"type":"Feature","properties":{"stop_id":"50993","stop_name":"Pie-IX / 54e Rue (50993)"},"geometry":{"type":"Point","coordinates":[-73.627141,45.582144]}},
 {"type":"Feature","properties":{"stop_id":"50995","stop_name":"Saint-Hubert / Mistral (50995)"},"geometry":{"type":"Point","coordinates":[-73.628368,45.547128]}},
 {"type":"Feature","properties":{"stop_id":"50996","stop_name":"Saint-Hubert / Mistral (50996)"},"geometry":{"type":"Point","coordinates":[-73.628696,45.547092]}},
 {"type":"Feature","properties":{"stop_id":"50997","stop_name":"Somerled / Wilson (50997)"},"geometry":{"type":"Point","coordinates":[-73.630331,45.476732]}},

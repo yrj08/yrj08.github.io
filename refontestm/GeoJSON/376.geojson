@@ -5,9 +5,9 @@
     {
       "type": "Feature",
       "properties": {
-        "route": "354",
+        "route": "376",
         "direction": "outbound",
-        "branch": "3548888",
+        "branch": "3768888",
         "variant": "main",
         "headsign": "Est - Gare d'autocars de Montréal",
         "stops": ["61254","58239","58241","58083","58261","58095","58263","58075",
@@ -428,10 +428,10 @@
       "type": "Feature",
       "properties": {
         "headsign": "Ouest - de Pierrefonds / du Château-Pierrefonds",
-        "route": "354",
+        "route": "376",
         "variant": "main",
         "direction": "inbound",
-        "branch": "3548999",
+        "branch": "3768999",
         "stops": ["60998","52844","52834","52783","52697","52625","52529","52463",
                   "52416","52327","52284","61261","57540","57522","57458","57454",
                   "57448","57444","57422","57790","57665","57658","62519","57652",
@@ -807,10 +807,10 @@
       "type": "Feature",
       "properties": {
         "headsign": "(X) Ouest - YUL Aéroport",
-        "route": "354",
+        "route": "376",
         "variant": "secondaire",
         "direction": "inbound",
-        "branch": "3549999",
+        "branch": "3769999",
         "stops": ["60998","52844","52834","52783","52697","52625","52529","52463",
                   "52416","52327","52284","61261"]
       },

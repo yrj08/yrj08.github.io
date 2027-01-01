@@ -4,14 +4,7 @@
   <title>Maps with Surrounding Text</title>
   <link rel="stylesheet" href="https://unpkg.com" />
   <style>
-    body { font-family: sans-serif; margin: 20px; line-height: 1.5; }
-    
-    /* Optional: Arrange map cards in a responsive grid (or remove for full-width stacking) */
-    .map-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
-      gap: 24px;
-    }
+    body {margin: 20px; line-height: 1.1;}
 
     .map-card {
       border: 1px solid #ddd;
@@ -134,16 +127,16 @@
     // --- Define and launch each map independently ---
 
     createBranchMap('map-1', {
-      'folder/444.geojson': {
+      'GeoJSON/444.geojson': {
         '4448888': { color: 'grey', weight: 4 }
       }
     });
 
     createBranchMap('map-2', {
-      'folder/444.geojson': {
-        '4449999': { color: 'black', weight: 2 } // Reuses cached 001.geojson with a different style!
+      'GeoJSON/121.geojson': {
+        '1218888': { color: 'black', weight: 2 } // Reuses cached 001.geojson with a different style!
       },
-      'folder/445.geojson': {
+      'GeoJSON/445.geojson': {
         '4458888': { color: 'blue', weight: 6 },
         '4459999': { color: 'orange', weight: 3 }
       }

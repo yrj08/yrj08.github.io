@@ -3,63 +3,21 @@
 <head>
   <title>Maps with Surrounding Text</title>
   <link rel="stylesheet" href="https://unpkg.com" />
-  <style>
-    body {margin: 20px; line-height: 1.1;}
-
-    .map-card {
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      padding: 16px;
-      background: #fafafa;
-    }
-
-    .map-box {
-      height: 400px;
-      width: 100%;
-      margin: 12px 0; /* Adds breathing room between text and map */
-      border-radius: 4px;
-    }
-  </style>
+  <style>#map { height: 500px; }</style>
 </head>
 <body>
   <h1>Regional Branch Overview</h1>
-  <p>Introductory text at the top of the page.</p>
+  <p>Some text before the first map.</p>
 
-  <div class="map-grid">
-    
-    <!-- MAP CARD 1 -->
-    <section class="map-card">
-      <!-- HTML BEFORE MAP 1 -->
-      <h2>1. North Sector</h2>
-      <p>Showing primary feeder line <strong>4448888</strong> in grey.</p>
+  <div id="map-1" class="map"></div>
 
-      <!-- THE MAP CONTAINER -->
-      <div id="map-1" class="map-box"></div>
+  <p>Some text between the first and second map.</p>
+  <h2>Second Section</h2>
+  <p>More details before the second map.</p>
 
-      <!-- HTML AFTER MAP 1 -->
-      <p><small><em>Note: Click any line on the map to inspect its branch ID.</em></small></p>
-    </section>
+  <div id="map-2" class="map"></div>
 
-    <!-- MAP CARD 2 -->
-    <section class="map-card">
-      <!-- HTML BEFORE MAP 2 -->
-      <h2>2. South & Central Connectors</h2>
-      <p>Comparing trunk routes across two GeoJSON datasets:</p>
-      <ul>
-        <li><span style="color: blue;">&#9632;</span> <strong>4561234</strong> (Thick Blue)</li>
-        <li><span style="color: orange;">&#9632;</span> <strong>4561266</strong> (Orange)</li>
-      </ul>
-
-      <!-- THE MAP CONTAINER -->
-      <div id="map-2" class="map-box"></div>
-
-      <!-- HTML AFTER MAP 2 -->
-      <p>Updated for Q1 network review. <a href="#top">Back to top</a></p>
-    </section>
-
-  </div>
-
-  <p>Closing summary text below all maps.</p>
+  <p>Closing text after the second map.</p>
 
   <script src="https://unpkg.com"></script>
   <script>

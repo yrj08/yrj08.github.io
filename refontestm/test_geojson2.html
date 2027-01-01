@@ -1,99 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Selective GeoJSON ID Renderer</title>
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
-  />
+  <meta charset="UTF-8">
+  <title>Plot Styled GeoJSON Branches</title>
+  <!-- 1. Include Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com" />
   <style>
-    html, body, #map {
-      height: 90%;
-      margin: 20;
-    }
+    body { margin: 0; padding: 0; }
+    #map { height: 100vh; width: 100vw; }
   </style>
 </head>
 <body>
   <div id="map"></div>
 
-  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- 2. Include Leaflet JS -->
+  <script src="https://unpkg.com"></script>
   <script>
-    // 1. Define which IDs to draw from which files and how to style each
-    const rules = [
-      { file: "GeoJSON/380.geojson", feature.properties.branch: "3808888", color: "blue", weight: 5 },
-      { file: "GeoJSON/444.geojson", feature.properties.branch: "4448888", color: "orange", weight: 3 },
-    ];
+    // 3. Configure files, target branch IDs, colors, and line thicknesses (weight in px)
+    const queryConfig = {
+      'GeoJSON/444.geojson': {
+        '4448888': { color: 'grey', weight: 4 }
+      },
+      'GeoJSON/445.geojson': {
+        '4458888': { color: 'blue', weight: 6 },
+        '4459999': { color: 'orange', weight: 3 }
+      }
+    };
 
-    const map = L.map("map").setView([0, 0], 2);
+    // Initialize map centered around Montreal
+    const map = L.map('map').setView([45.58966, -73.538931], 13);
 
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      attribution: "&copy; OpenStreetMap contributors",
+    // Add a clean basemap so colored lines stand out clearly
+    L.tileLayer('https://{s}about:sanitized{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+      maxZoom: 19
     }).addTo(map);
 
-    // Cache fetched GeoJSON promises by file path so each file is fetched once
-    const fileCache = new Map();
-    function loadGeoJson(url) {
-      if (!fileCache.has(url)) {
-        const promise = fetch(url).then((res) => {
-          if (!res.ok) {
-            throw new Error(`Failed to load ${url}: ${res.status} ${res.statusText}`);
-          }
-          return res.json();
-        });
-        fileCache.set(url, promise);
-      }
-      return fileCache.get(url);
-    }
+    // Group to hold all plotted branches so we can auto-zoom to fit them
+    const allBranchesGroup = L.featureGroup().addTo(map);
 
-    async function renderSelectedFeatures() {
-      const bounds = L.latLngBounds();
-
-      for (const rule of rules) {
+    async function plotBranches(config) {
+      const filePromises = Object.entries(config).map(async ([fileUrl, branchStyles]) => {
         try {
-          const data = await loadGeoJson(rule.file);
-          const allFeatures = Array.isArray(data.features) ? data.features : [];
-          const matching = allFeatures.filter(
-            (f) => f?.properties?.some_id === rule.id
-          );
+          const response = await fetch(fileUrl);
+          if (!response.ok) throw new Error(`HTTP ${response.status} on ${fileUrl}`);
+          const geojson = await response.json();
 
-          if (matching.length === 0) {
-            console.warn(`No features with some_id="${rule.id}" in ${rule.file}`);
-            continue;
-          }
+          // Filter features matching any requested branch ID in this file
+          const matchingFeatures = geojson.features.filter(feature => {
+            const branchId = feature.properties && String(feature.properties.branch);
+            return branchId && Object.hasOwn(branchStyles, branchId);
+          });
 
-          const layer = L.geoJSON(
-            { type: "FeatureCollection", features: matching },
-            {
-              style: {
-                color: rule.color,
-                weight: rule.weight,
-                opacity: 0.9,
-              },
-              onEachFeature(feature, leafletLayer) {
-                leafletLayer.bindPopup(
-                  `<strong>some_id:</strong> ${rule.id}<br><strong>file:</strong> ${rule.file}`
-                );
-              },
+          // Plot each matching feature with its custom color and thickness
+          L.geoJSON(matchingFeatures, {
+            style: (feature) => {
+              const branchId = String(feature.properties.branch);
+              const custom = branchStyles[branchId];
+              return {
+                color: custom.color,     // Accepts color names or hex codes (e.g., '#ff6600')
+                weight: custom.weight,   // Line thickness in pixels
+                opacity: 0.9
+              };
+            },
+            onEachFeature: (feature, layer) => {
+              // Optional: show branch ID when clicked
+              layer.bindPopup(`<b>Branch:</b> ${feature.properties.branch}`);
             }
-          ).addTo(map);
+          }).addTo(allBranchesGroup);
 
-          if (layer.getBounds().isValid()) {
-            bounds.extend(layer.getBounds());
-          }
         } catch (err) {
-          console.error(err);
+          console.error(`Error loading ${fileUrl}:`, err);
         }
-      }
+      });
 
-      if (bounds.isValid()) {
-        map.fitBounds(bounds, { padding: [30, 30] });
+      await Promise.all(filePromises);
+
+      // Automatically zoom and center the map to fit all plotted branches
+      if (allBranchesGroup.getLayers().length > 0) {
+        map.fitBounds(allBranchesGroup.getBounds(), { padding: [30, 30] });
       }
     }
 
-    renderSelectedFeatures();
+    plotBranches(queryConfig);
   </script>
 </body>
 </html>

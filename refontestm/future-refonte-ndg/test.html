@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Maps with Surrounding Text</title>
+  <link rel="stylesheet" href="https://unpkg.com" />
+  <style>
+    body { font-family: sans-serif; margin: 20px; line-height: 1.5; }
+    
+    /* Optional: Arrange map cards in a responsive grid (or remove for full-width stacking) */
+    .map-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+      gap: 24px;
+    }
+
+    .map-card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 16px;
+      background: #fafafa;
+    }
+
+    .map-box {
+      height: 400px;
+      width: 100%;
+      margin: 12px 0; /* Adds breathing room between text and map */
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Regional Branch Overview</h1>
+  <p>Introductory text at the top of the page.</p>
+
+  <div class="map-grid">
+    
+    <!-- MAP CARD 1 -->
+    <section class="map-card">
+      <!-- HTML BEFORE MAP 1 -->
+      <h2>1. North Sector</h2>
+      <p>Showing primary feeder line <strong>4448888</strong> in grey.</p>
+
+      <!-- THE MAP CONTAINER -->
+      <div id="map-1" class="map-box"></div>
+
+      <!-- HTML AFTER MAP 1 -->
+      <p><small><em>Note: Click any line on the map to inspect its branch ID.</em></small></p>
+    </section>
+
+    <!-- MAP CARD 2 -->
+    <section class="map-card">
+      <!-- HTML BEFORE MAP 2 -->
+      <h2>2. South & Central Connectors</h2>
+      <p>Comparing trunk routes across two GeoJSON datasets:</p>
+      <ul>
+        <li><span style="color: blue;">&#9632;</span> <strong>4561234</strong> (Thick Blue)</li>
+        <li><span style="color: orange;">&#9632;</span> <strong>4561266</strong> (Orange)</li>
+      </ul>
+
+      <!-- THE MAP CONTAINER -->
+      <div id="map-2" class="map-box"></div>
+
+      <!-- HTML AFTER MAP 2 -->
+      <p>Updated for Q1 network review. <a href="#top">Back to top</a></p>
+    </section>
+
+  </div>
+
+  <p>Closing summary text below all maps.</p>
+
+  <script src="https://unpkg.com"></script>
+  <script>
+    // Cache fetched GeoJSON files so shared files aren't downloaded twice
+    const geojsonCache = new Map();
+
+    async function fetchGeoJSON(filePath) {
+      if (!geojsonCache.has(filePath)) {
+        const promise = fetch(filePath).then(res => {
+          if (!res.ok) throw new Error(`HTTP ${res.status} loading ${filePath}`);
+          return res.json();
+        });
+        geojsonCache.set(filePath, promise);
+      }
+      return geojsonCache.get(filePath);
+    }
+
+    // Reusable function to initialize and populate any map container
+    async function createBranchMap(containerId, config) {
+      const map = L.map(containerId).setView([45.4854545, -73.726357], 11);
+      
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors'
+      }).addTo(map);
+
+      const allLines = L.featureGroup().addTo(map);
+
+      const requests = Object.entries(config).map(async ([filePath, branchStyles]) => {
+        try {
+          const geojson = await fetchGeoJSON(filePath);
+
+          for (const feature of geojson.features) {
+            const branchId = feature.properties && String(feature.properties.branch).trim();
+
+            if (branchId && Object.hasOwn(branchStyles, branchId)) {
+              const style = branchStyles[branchId];
+              const geom = feature.geometry;
+
+              const latlngs = geom.type === 'MultiLineString'
+                ? geom.coordinates.map(line => line.map(c => [c[1], c[0]]))
+                : geom.coordinates.map(c => [c[1], c[0]]);
+
+              L.polyline(latlngs, {
+                color: style.color,
+                weight: style.weight
+              })
+              .bindPopup(`Branch: ${branchId}`)
+              .addTo(allLines);
+            }
+          }
+        } catch (err) {
+          console.error(`[${containerId}] Error:`, err);
+        }
+      });
+
+      await Promise.all(requests);
+
+      if (allLines.getLayers().length > 0) {
+        map.fitBounds(allLines.getBounds());
+      }
+
+      return map;
+    }
+
+    // --- Define and launch each map independently ---
+
+    createBranchMap('map-1', {
+      'folder/444.geojson': {
+        '4448888': { color: 'grey', weight: 4 }
+      }
+    });
+
+    createBranchMap('map-2', {
+      'folder/444.geojson': {
+        '4449999': { color: 'black', weight: 2 } // Reuses cached 001.geojson with a different style!
+      },
+      'folder/445.geojson': {
+        '4458888': { color: 'blue', weight: 6 },
+        '4459999': { color: 'orange', weight: 3 }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -10,8 +10,8 @@
   />
   <style>
     html, body, #map {
-      height: 100%;
-      margin: 0;
+      height: 90%;
+      margin: 20;
     }
   </style>
 </head>
@@ -22,8 +22,8 @@
   <script>
     // 1. Define which IDs to draw from which files and how to style each
     const rules = [
-      { file: "GeoJSON/380.geojson", branch: "3808888", color: "blue", weight: 5 },
-      { file: "GeoJSON/444.geojson", branch: "4448888", color: "orange", weight: 3 },
+      { file: "GeoJSON/380.geojson", feature.properties.branch: "3808888", color: "blue", weight: 5 },
+      { file: "GeoJSON/444.geojson", feature.properties.branch: "4448888", color: "orange", weight: 3 },
     ];
 
     const map = L.map("map").setView([0, 0], 2);

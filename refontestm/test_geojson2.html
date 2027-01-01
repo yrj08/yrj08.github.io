@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selective GeoJSON ID Renderer</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+  />
+  <style>
+    html, body, #map {
+      height: 100%;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // 1. Define which IDs to draw from which files and how to style each
+    const rules = [
+      { file: "GeoJSON/380.geojson", branch: "3808888", color: "blue", weight: 5 },
+      { file: "GeoJSON/444.geojson", branch: "4448888", color: "orange", weight: 3 },
+    ];
+
+    const map = L.map("map").setView([0, 0], 2);
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: "&copy; OpenStreetMap contributors",
+    }).addTo(map);
+
+    // Cache fetched GeoJSON promises by file path so each file is fetched once
+    const fileCache = new Map();
+    function loadGeoJson(url) {
+      if (!fileCache.has(url)) {
+        const promise = fetch(url).then((res) => {
+          if (!res.ok) {
+            throw new Error(`Failed to load ${url}: ${res.status} ${res.statusText}`);
+          }
+          return res.json();
+        });
+        fileCache.set(url, promise);
+      }
+      return fileCache.get(url);
+    }
+
+    async function renderSelectedFeatures() {
+      const bounds = L.latLngBounds();
+
+      for (const rule of rules) {
+        try {
+          const data = await loadGeoJson(rule.file);
+          const allFeatures = Array.isArray(data.features) ? data.features : [];
+          const matching = allFeatures.filter(
+            (f) => f?.properties?.some_id === rule.id
+          );
+
+          if (matching.length === 0) {
+            console.warn(`No features with some_id="${rule.id}" in ${rule.file}`);
+            continue;
+          }
+
+          const layer = L.geoJSON(
+            { type: "FeatureCollection", features: matching },
+            {
+              style: {
+                color: rule.color,
+                weight: rule.weight,
+                opacity: 0.9,
+              },
+              onEachFeature(feature, leafletLayer) {
+                leafletLayer.bindPopup(
+                  `<strong>some_id:</strong> ${rule.id}<br><strong>file:</strong> ${rule.file}`
+                );
+              },
+            }
+          ).addTo(map);
+
+          if (layer.getBounds().isValid()) {
+            bounds.extend(layer.getBounds());
+          }
+        } catch (err) {
+          console.error(err);
+        }
+      }
+
+      if (bounds.isValid()) {
+        map.fitBounds(bounds, { padding: [30, 30] });
+      }
+    }
+
+    renderSelectedFeatures();
+  </script>
+</body>
+</html>
